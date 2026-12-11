@@ -7,6 +7,7 @@ Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, Un
 - MSc Data Science and its Applications (Distinction), University of Essex, 2025 – 2026
 - Specialisation programme in Applied Statistics, UNAM (IIMAS), 2021 – 2023
 - BSc Actuarial Science, UNAM, 2016 – 2020
+- Technical programme in Computing (web programming), Escuela Nacional Preparatoria No. 6 "Antonio Caso" (UNAM), 2014 – 2016
 
 ## Selected work
 
