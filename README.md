@@ -8,6 +8,7 @@ Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, Un
 - [Banking intent classification](https://github.com/Monival1998/banking-intent-nlp): NLP routing with a human hand-off rule.
 - [Claim frequency with neural networks](https://github.com/Monival1998/claim-frequency-neural-net): neural net vs GLM and boosting.
 - [Crime and climate in Colchester](https://github.com/Monival1998/colchester-crime-climate): data visualisation in R.
+- [Social network analysis](https://github.com/Monival1998/karate-club-network-analysis) (group work): Zachary's Karate Club with NetworkX.
 
 ## Tools
 
