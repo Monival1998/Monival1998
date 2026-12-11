@@ -2,6 +2,8 @@
 
 Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, University of Essex).
 
+[LinkedIn](https://www.linkedin.com/in/monica-valeria-galindo-madrigal-8880501b6/)
+
 ## Education
 
 - MSc Data Science and its Applications (Distinction), University of Essex, 2025 – 2026
