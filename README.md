@@ -2,6 +2,12 @@
 
 Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, University of Essex).
 
+## Education
+
+- MSc Data Science and its Applications (Distinction), University of Essex, 2025 – 2026
+- Specialisation programme in Applied Statistics, UNAM (IIMAS), 2021 – 2023
+- BSc Actuarial Science, UNAM, 2016 – 2020
+
 ## Selected work
 
 | Project | What it does | Methods |
