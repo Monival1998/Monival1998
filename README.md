@@ -12,6 +12,9 @@ Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, Un
 
 ## Tools
 
-Python (pandas, scikit-learn, TensorFlow), SQL, R, SAS, VBA, Power BI, Tableau, Git.
+- **Languages:** Python, R, SQL (SQL Server), SAS, VBA, C++, HTML, CSS
+- **Python libraries:** pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras, statsmodels, arch, Matplotlib, yfinance
+- **R packages:** tidyverse, ggplot2, plotly, leaflet
+- **BI and other:** Power BI, Tableau, Excel (advanced), Git
 
 Spanish (native), English (C1), German (B1).
