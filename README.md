@@ -1,0 +1,15 @@
+# Mónica Galindo
+
+Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, University of Essex). I have worked in banking and consulting in Mexico City.
+
+## Projects
+
+- [Credit risk scorecard](https://github.com/Monival1998/credit-risk-scorecard): WoE logistic scorecard vs gradient boosting.
+- [Banking intent classification](https://github.com/Monival1998/banking-intent-nlp): NLP routing with a human hand-off rule.
+- [Claim frequency with neural networks](https://github.com/Monival1998/claim-frequency-neural-net): neural net vs GLM and boosting.
+
+## Tools
+
+Python (pandas, scikit-learn, TensorFlow), SQL, R, SAS, VBA, Power BI, Tableau, Git.
+
+Spanish (native), English (C1), German (B1).
