@@ -1,7 +1,6 @@
-# Mónica Galindo
+# Valeria Galindo
 
-Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, University of Essex). I have worked in banking and consulting in Mexico City.
-
+Actuary (UNAM) with an MSc in Data Science and its Applications (Distinction, University of Essex). 
 ## Projects
 
 - [Value-at-Risk forecasting](https://github.com/Monival1998/var-forecasting-garch-lstm) (MSc dissertation): GARCH, LSTM and hybrid models on three assets.
